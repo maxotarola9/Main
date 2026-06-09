@@ -21,7 +21,7 @@ while ejecutando:
 
     if opcion == "1":
         print("\n╔" + "═" * 49 + "╗")
-        print(f"║  Bicicletas actualmente disponibles: {bicis_disponibles}         ║")
+        print(f"║  Bicicletas disponibles: {bicis_disponibles}         ║")
         print("╚" + "═" * 49 + "╝")
 
     elif opcion == "2":
